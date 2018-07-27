@@ -1,6 +1,6 @@
 Sample `nginx.conf` configuration for validating Bearer Access Tokens passed as cookie against a ORY/Hydra Authorization Server.
 
-```lua
+```nginx
 events {
   worker_connections 128;
 }
