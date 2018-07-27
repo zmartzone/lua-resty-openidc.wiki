@@ -1,4 +1,4 @@
-```lua
+```nginx
 events {
   worker_connections 128;
 }
