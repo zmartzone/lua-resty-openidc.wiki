@@ -1,7 +1,7 @@
 Sample `nginx.conf` configuration for verifying Bearer JWT Access Tokens against a pre-configured secret/key.
 Once successfully verified, the NGINX server may function as a reverse proxy to an internal origin server.
 
-```lua
+```nginx
 events {
   worker_connections 128;
 }
