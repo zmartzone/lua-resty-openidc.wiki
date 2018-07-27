@@ -1,6 +1,6 @@
 Sample `nginx.conf` configuration for validating Bearer Access Tokens against a PingFederate OAuth 2.0 Authorization Server.
 
-```lua
+```nginx
 events {
   worker_connections 128;
 }
