@@ -37,7 +37,7 @@ server {
      ngx.exit(ngx.HTTP_FORBIDDEN)
    end
 
-   if json.aud[1]~= opts.client_id then
+   if json.aud ~= opts.client_id then
      ngx.log(ngx.STDERR, "Client ID does not match")
      ngx.status = 403
      ngx.exit(ngx.HTTP_FORBIDDEN)
